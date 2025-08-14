@@ -1,0 +1,32 @@
+input[type="text"]{
+    display: inline-block;
+    margin-left: 9px;
+    width: 38%;
+
+}
+input[class="First name"]{
+    margin-left: 43px;
+}
+
+.text_begin{
+    text-align: center;
+    margin: 30px 0 30px 0;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.footer{
+    width: fit-content;
+    margin: auto;
+}
+a{
+    display: inline-block;
+    color: #ffa627;
+}
+p{
+    display: inline-block;
+    color: #dce4e8;
+    text-decoration: none;
+    font-family: monospace;
+    font-size: 13px;
+}

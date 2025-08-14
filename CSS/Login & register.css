@@ -1,0 +1,110 @@
+body{
+    margin-top: 0;
+    /* background-color: #2e3538; */
+    background-image: url(../IMG/HOME/Capture.PNG);
+    background-repeat: repeat-y;
+    background-size: cover;
+
+}
+.LOGO_IMG{
+    width: 100px;
+    height: 100px;
+    border-width: 5px;
+    position: relative;
+    top: 50px;
+    z-index: 99999;
+    border: 2px solid #dce4e8;
+    
+}
+img{
+    padding-top: 16px;
+}
+.login{
+    width: 60%;
+    height: 70%;
+    margin: auto;
+    border-radius: 10px;
+    background-color:  #1d232694;
+    
+}
+.content{
+    display: inline-block;
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.img_login{
+    display: inline-block;
+    width: 49.5%;
+    height: 100%;
+    border-radius: 10px;
+    border-bottom-left-radius: 0;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.img_contain{
+    width: 90%;
+    height: 90%;
+    margin: 8.5% auto 0 auto;
+    background-image: url(../IMG/MENU/PIZZAS/9.gif);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+h3{
+    font-family: monospace;
+    font-weight: lighter;
+    margin: 10px;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+h3[class="creat"]{
+    text-align: center;
+    margin: 30px 0 80px 0;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+input{
+    display: block;
+    width: 80%;
+    height: 9%;
+    margin: 15px auto 10px auto;
+    background-color: #1d2326;
+    outline: 0;
+    border: 0;
+    text-indent: 8px;
+    border-bottom: 1px solid #dce4e8;
+    color: #dce4e8;
+    font-weight: lighter;
+    font-family: sans-serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+input[type="submit"]{
+    width: 25%;
+    border-radius: 30px;
+    border: 0;
+    background-color: #dce4e8a9;
+    color: #1d2326;
+    font-size: 18px;
+}
+input:focus{
+    letter-spacing: 1px;
+}
+input[type="submit"]:hover{
+    background-color: #ffa627;
+    color: #dce4e8;
+}
+
+a{
+    color: #dce4e8;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    font-family: monospace;
+    font-size: 13px;
+    margin: auto;
+    color: #ffa627;
+
+}

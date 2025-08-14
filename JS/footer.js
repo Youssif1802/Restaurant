@@ -1,0 +1,32 @@
+document.write('<div class="lower_img">');
+    document.write(' <div class="contain">');
+        document.write('<div class="left">');
+            document.write('<img class="img_left" src="../IMG/icon_1.png">');
+            document.write('<h3>QUALITY FOODS</h3>');
+            document.write('<p>we take pride in offering an exceptional dining experience that is sure to tantalize your taste buds and leave you with unforgettable memories. Our restaurant is a celebration of gastronomy, where passion for food and a dedication to quality come together to create a culinary journey like no other.</p>');
+        document.write('</div>');
+        document.write('<div class="middle">');
+            document.write('<img class="img_middle" src="../IMG/icon_3.png">');
+            document.write('<h3>FASTEST DELIVERY</h3>');
+            document.write('<p>we understand that time is of the essence, and we are committed to bringing you unparalleled speed and efficiency. Our mission is to deliver your favorite meals, groceries, and essentials to your doorstep in the shortest possible time, without compromising on quality.</p>');
+        document.write('</div>');
+        document.write('<div class="right">');
+            document.write('<img class="img_right" src="../IMG/icon_2.png">');
+            document.write('<h3>ORIGINAL RECIPES</h3>');
+            document.write('<p>we take pride in our passion for culinary innovation and creating unique, one-of-a-kind dishes that delight the senses. Our talented team of chefs constantly pushes the boundaries of taste and presentation to offer you a dining experience like no other.</p>');
+        document.write('</div>');
+    document.write(' </div>');
+document.write('</div>');
+
+document.write('<div class="main">');
+    document.write('<div class="logo_footer">');
+        document.write('<img class="logo_img_footer" src="../IMG/Logo down.PNG" alt="">');
+    document.write('</div>');
+    document.write('<a href="index.html">HOME</a>');
+    document.write('<a href="../HTML/Login.html">LOGIN</a>');
+    document.write('<a href="../HTML/Registeration.html">REGISTER</a>');
+    document.write('<a href="Menu.html">MENU</a>');
+    document.write('<a href="About.html">ABOUT</a>');
+    document.write('<a href="../HTML/COntact.html">CONTACT</a>');
+    document.write('<h6>Copyright &copysr; 2025 Vincent. youssif magdy</h6>');
+document.write('</div>')
